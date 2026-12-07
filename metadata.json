@@ -1,0 +1,6 @@
+{
+  "name": "Outsy",
+  "description": "Make your free time count. Discover local activities, get personalized free-time plans, and organize real-world meetups.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
